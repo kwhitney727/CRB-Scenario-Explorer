@@ -3,8 +3,9 @@ CRB-Scenario-Explorer: Colorado River Basin Scenario Explorer
 | CRB-Scenario-Explorer Links & Badges              |                                                                             |
 |------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | License                | [![GitHub license](https://img.shields.io/badge/license-GPLv3-blue.svg)](https://raw.githubusercontent.com/kwhitney727/CRB-Scenario-Explorer/master/LICENSE) |
-| CRB-Scenario-Explorer Shiny App        | [https://kmwhitne.shinyapps.io/crb-scenario-explorer/](https://kmwhitne.shinyapps.io/crb-scenario-explorer/) |
+| CRB-Scenario-Explorer Shiny App        | [https://kmwhitne-crb-scenario-explorer.share.connect.posit.cloud/](https://kmwhitne-crb-scenario-explorer.share.connect.posit.cloud/) |
 
+> **Note:** CRB-Scenario-Explorer moved from shinyapps.io to Posit Connect Cloud in December 2026, as Posit retires the shinyapps.io service. The app URL printed in Whitney et al. (2023b)<sup>5</sup> (https://kmwhitne.shinyapps.io/CRB-Scenario-Explorer) no longer works. Please use the link above.
 The Colorado River Basin Scenario Explorer (CRB-Scenario-Explorer) is an interactive web-based tool made using the Shiny R web application framework, version 1.7.2, for the R programming language.<sup>1,2</sup>
 The application includes various abilities to explore and visualize hydrologic projections over the Colorado River Basin (CRB) results generated with the Variable Infiltration Capacity (VIC) model.<sup>3</sup>
 Details of the underlying VIC model research can be found in Whitney et al. (2023a).<sup>4</sup> The methods of developing CRB-Scenario-Explorer (including the stakeholder engagement and user-experience testing process) are detailed in Whitney et al. (2023b).<sup>5</sup>
